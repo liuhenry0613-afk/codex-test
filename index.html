@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>素材管理系统后台原型</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="logo">素材管理后台</div>
+        <nav class="menu" aria-label="主导航">
+          <button class="menu-item active" data-page="category">分类管理</button>
+          <button class="menu-item" data-page="tag">标签管理</button>
+          <button class="menu-item" data-page="user">用户管理</button>
+        </nav>
+      </aside>
+
+      <main class="content">
+        <header class="topbar">
+          <h1 id="page-title">分类管理</h1>
+          <button class="primary-btn">新建</button>
+        </header>
+
+        <section class="page active" id="page-category" aria-label="分类管理页">
+          <div class="card">
+            <table>
+              <thead>
+                <tr>
+                  <th>分类名称</th>
+                  <th>分类描述</th>
+                  <th>创建时间</th>
+                  <th>操作按钮</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>图片素材</td>
+                  <td>用于存储活动海报与横幅</td>
+                  <td>2026-04-01 10:22</td>
+                  <td class="actions"><button>编辑</button><button class="danger">删除</button></td>
+                </tr>
+                <tr>
+                  <td>视频素材</td>
+                  <td>宣传视频与短片</td>
+                  <td>2026-04-03 15:10</td>
+                  <td class="actions"><button>编辑</button><button class="danger">删除</button></td>
+                </tr>
+                <tr>
+                  <td>文档素材</td>
+                  <td>产品手册与说明书</td>
+                  <td>2026-04-09 09:35</td>
+                  <td class="actions"><button>编辑</button><button class="danger">删除</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="page" id="page-tag" aria-label="标签管理页">
+          <div class="card">
+            <table>
+              <thead>
+                <tr>
+                  <th>标签名称</th>
+                  <th>所属分类</th>
+                  <th>标签状态</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>节日活动</td>
+                  <td>图片素材</td>
+                  <td><span class="status enabled">启用</span></td>
+                </tr>
+                <tr>
+                  <td>新品发布</td>
+                  <td>视频素材</td>
+                  <td><span class="status enabled">启用</span></td>
+                </tr>
+                <tr>
+                  <td>内部资料</td>
+                  <td>文档素材</td>
+                  <td><span class="status disabled">禁用</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="page" id="page-user" aria-label="用户管理页">
+          <div class="card">
+            <table>
+              <thead>
+                <tr>
+                  <th>用户名称</th>
+                  <th>角色</th>
+                  <th>状态</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>王小明</td>
+                  <td>管理员</td>
+                  <td><span class="status enabled">正常</span></td>
+                </tr>
+                <tr>
+                  <td>李小红</td>
+                  <td>运营</td>
+                  <td><span class="status enabled">正常</span></td>
+                </tr>
+                <tr>
+                  <td>张小强</td>
+                  <td>审核员</td>
+                  <td><span class="status disabled">停用</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
